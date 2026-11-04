@@ -256,7 +256,9 @@ A layout is a tree of nodes. Four types:
 
 - `block`: shows content. `"content"` is `{ "mod": "<folder>", "props": {...} }`,
   `{ "terminal": "t7" }`, `{ "tab": "active" }` (the shown tab's
-  terminals as it arranges them), or `{ "agent": "focused" }`. An agent block
+  terminals as it arranges them; `"empty": "<folder>"` names a mod shown
+  while no space is selected, and closing the shown space then selects
+  none instead of the next one), or `{ "agent": "focused" }`. An agent block
   shows one terminal at full size. It shows the agent chosen by `agent.focus`,
   `agent.select`, `agent.next` or `agent.prev`. Otherwise it shows the focused
   pane's agent or the first agent in navigation order.
